@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse -Depth 5 -Path \"C:\\\\Users\\\\CRamos.SPA09NMW000102\\\\Documents\\\\GitHub\\\\ElectronicInvoiceV2_API\" | Select-Object FullName | ForEach-Object { $_.FullName })",
+      "Bash(Get-ChildItem -Path \"C:\\\\software\\\\CFDI40_SSC_MPrince\" -Depth 1)",
+      "Bash(Select-Object Name, PSIsContainer, LastWriteTime)",
+      "Bash(Format-Table -AutoSize)"
+    ]
+  }
+}
